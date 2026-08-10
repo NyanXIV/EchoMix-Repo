@@ -9,7 +9,7 @@
     "LastUpdate": 1786323810,
     "Changelog": "You can now add your Discord name (optional) when submitting a bug report from the in-game window, so the developer can follow up with you directly about what you ran into instead of hoping you spot a reply somewhere in a public channel.",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://echomix.app",
+    "RepoUrl": "https://echoxiv.com",
     "Tags": ["dj", "music", "audio", "party"],
     "CategoryTags": ["UI", "Sound"],
     "DalamudApiLevel": 15,
