@@ -8,6 +8,7 @@
     "Punchline": "Spin tracks and let the party sync in.",
     "Changelog": "Fixed joining a password-protected show from the Live Shows grid silently failing with no explanation - it now prompts for the password, and shows a real error if it's wrong. Password-protected shows now show a lock icon on their Join button so you know up front a password's needed.",
     "ApplicableVersion": "any",
+    "LastUpdate": 1786230553,
     "RepoUrl": "https://echomix.app",
     "Tags": ["dj", "music", "audio", "party"],
     "CategoryTags": ["UI", "Sound"],
