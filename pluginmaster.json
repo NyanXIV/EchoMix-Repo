@@ -36,5 +36,24 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/jfraygit/EchoMix-Repo/main/EchoSim-latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/jfraygit/EchoMix-Repo/main/EchoSim-latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/jfraygit/EchoMix-Repo/main/EchoSim-latest.zip"
+  },
+  {
+    "Author": "jFray",
+    "Name": "EchoNav",
+    "InternalName": "EchoNav.Plugin",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Lists the Critical Encounters and FATEs running in Occult Crescent: North Horn and walks you to any of them with a single click, choosing between walking, an aetheryte hop and Occult Return. Also tracks the pot cycle, keeps your knowledge-crystal buffs topped up, and can step around monsters and pick up coffers on the way. Does nothing outside North Horn.",
+    "Punchline": "See what's up in North Horn, then click once to get there.",
+    "LastUpdate": 1786429472,
+    "Changelog": "EchoNav's first release.\nLists every Critical Encounter and FATE running in Occult Crescent: North Horn, in the order they turned up, with the registration countdown the map does not show you.\nClick one and it takes you there - walking, riding to an aetheryte and teleporting, or using Occult Return, whichever actually gets you there soonest. Taking the controls at any point ends the trip rather than fighting you for the character.\nThe pot cycle is tracked in the title bar: which side the next one is on and how long until it spawns. Click it to head there before it does.\nOptionally keeps your knowledge-crystal buffs topped up at a crystal, steps around monsters where there is room to, and picks up coffers it passes.\nNothing happens outside North Horn - no tables are read, no collision files are touched, and no key is ever held down.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://echoxiv.com",
+    "Tags": ["fate", "navigation", "occult crescent", "north horn", "field operations"],
+    "CategoryTags": ["Utility"],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/jfraygit/EchoMix-Repo/main/echonav-icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/jfraygit/EchoMix-Repo/main/EchoNav-latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/jfraygit/EchoMix-Repo/main/EchoNav-latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/jfraygit/EchoMix-Repo/main/EchoNav-latest.zip"
   }
 ]
