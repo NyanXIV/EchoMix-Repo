@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EchoMix.AudioHost/EchoMix.AudioHost.csproj" />
+  <Project Path="EchoMix.Plugin/EchoMix.Plugin.csproj" />
+  <Project Path="EchoMix.Shared/EchoMix.Shared.csproj" />
+</Solution>

@@ -1,0 +1,7 @@
+# Reverse-engineering scaffolding, not part of the reconstructed source
+_meta/
+
+# Standard .NET
+bin/
+obj/
+*.user
